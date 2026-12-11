@@ -1,0 +1,1792 @@
+{
+  "source": {
+    "provider": "LRCLIB",
+    "track_id": 25788200,
+    "verified": true,
+    "word_timing": "estimated-from-line-timestamps"
+  },
+  "track": {
+    "title": "Kamariya",
+    "artist": "Lijo George, DJ Chetas & Darshan Raval",
+    "album": "Mitron (Original Motion Picture Soundtrack)",
+    "duration": 187.008
+  },
+  "lines": [
+    {
+      "start": 0.74,
+      "end": 3.41,
+      "words": [
+        {
+          "text": "ઓ,",
+          "romanized": "o,",
+          "start": 0.74,
+          "end": 1.63
+        },
+        {
+          "text": "હાલો",
+          "romanized": "halo",
+          "start": 1.63,
+          "end": 3.41
+        }
+      ]
+    },
+    {
+      "start": 3.41,
+      "end": 11.23,
+      "words": [
+        {
+          "text": "કમરિયા,",
+          "romanized": "kamariya,",
+          "start": 3.41,
+          "end": 7.621
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 7.621,
+          "end": 11.23
+        }
+      ]
+    },
+    {
+      "start": 11.23,
+      "end": 49.96,
+      "words": [
+        {
+          "text": "કમરિયા,",
+          "romanized": "kamariya,",
+          "start": 11.23,
+          "end": 32.085
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 32.085,
+          "end": 49.96
+        }
+      ]
+    },
+    {
+      "start": 49.96,
+      "end": 51.95,
+      "words": [
+        {
+          "text": "છમા-છમ",
+          "romanized": "chama-chama",
+          "start": 49.96,
+          "end": 50.955
+        },
+        {
+          "text": "નાચ",
+          "romanized": "naca",
+          "start": 50.955,
+          "end": 51.453
+        },
+        {
+          "text": "આજે",
+          "romanized": "aje",
+          "start": 51.453,
+          "end": 51.95
+        }
+      ]
+    },
+    {
+      "start": 51.95,
+      "end": 53.75,
+      "words": [
+        {
+          "text": "ધમા-ધમ",
+          "romanized": "dhama-dhama",
+          "start": 51.95,
+          "end": 52.781
+        },
+        {
+          "text": "ઢોલ",
+          "romanized": "dhola",
+          "start": 52.781,
+          "end": 53.196
+        },
+        {
+          "text": "બાજે",
+          "romanized": "baje",
+          "start": 53.196,
+          "end": 53.75
+        }
+      ]
+    },
+    {
+      "start": 53.75,
+      "end": 55.8,
+      "words": [
+        {
+          "text": "Non-stop",
+          "romanized": "Non-stop",
+          "start": 53.75,
+          "end": 54.661
+        },
+        {
+          "text": "हल्ला",
+          "romanized": "halla",
+          "start": 54.661,
+          "end": 55.231
+        },
+        {
+          "text": "मचेगा",
+          "romanized": "macega",
+          "start": 55.231,
+          "end": 55.8
+        }
+      ]
+    },
+    {
+      "start": 55.8,
+      "end": 57.56,
+      "words": [
+        {
+          "text": "ओए,",
+          "romanized": "oe,",
+          "start": 55.8,
+          "end": 56.28
+        },
+        {
+          "text": "नाचो",
+          "romanized": "naco",
+          "start": 56.28,
+          "end": 56.92
+        },
+        {
+          "text": "सारे",
+          "romanized": "sare",
+          "start": 56.92,
+          "end": 57.56
+        }
+      ]
+    },
+    {
+      "start": 57.56,
+      "end": 59.6,
+      "words": [
+        {
+          "text": "प-प-प-प",
+          "romanized": "pa-pa-pa-pa",
+          "start": 57.56,
+          "end": 58.58
+        },
+        {
+          "text": "पीपणी",
+          "romanized": "pipani",
+          "start": 58.58,
+          "end": 59.309
+        },
+        {
+          "text": "पे",
+          "romanized": "pe",
+          "start": 59.309,
+          "end": 59.6
+        }
+      ]
+    },
+    {
+      "start": 59.6,
+      "end": 61.69,
+      "words": [
+        {
+          "text": "आजा",
+          "romanized": "aja",
+          "start": 59.6,
+          "end": 60.018
+        },
+        {
+          "text": "नया",
+          "romanized": "naya",
+          "start": 60.018,
+          "end": 60.436
+        },
+        {
+          "text": "step",
+          "romanized": "step",
+          "start": 60.436,
+          "end": 60.993
+        },
+        {
+          "text": "सीखें",
+          "romanized": "sikhem",
+          "start": 60.993,
+          "end": 61.69
+        }
+      ]
+    },
+    {
+      "start": 61.69,
+      "end": 63.56,
+      "words": [
+        {
+          "text": "Non-stop",
+          "romanized": "Non-stop",
+          "start": 61.69,
+          "end": 62.521
+        },
+        {
+          "text": "हल्ला",
+          "romanized": "halla",
+          "start": 62.521,
+          "end": 63.041
+        },
+        {
+          "text": "मचेगा",
+          "romanized": "macega",
+          "start": 63.041,
+          "end": 63.56
+        }
+      ]
+    },
+    {
+      "start": 63.56,
+      "end": 65.58,
+      "words": [
+        {
+          "text": "ओए,",
+          "romanized": "oe,",
+          "start": 63.56,
+          "end": 64.111
+        },
+        {
+          "text": "नाचो",
+          "romanized": "naco",
+          "start": 64.111,
+          "end": 64.845
+        },
+        {
+          "text": "सारे",
+          "romanized": "sare",
+          "start": 64.845,
+          "end": 65.58
+        }
+      ]
+    },
+    {
+      "start": 65.58,
+      "end": 68.97,
+      "words": [
+        {
+          "text": "अपनी",
+          "romanized": "apani",
+          "start": 65.58,
+          "end": 66.102
+        },
+        {
+          "text": "famous",
+          "romanized": "famous",
+          "start": 66.102,
+          "end": 66.884
+        },
+        {
+          "text": "है",
+          "romanized": "hai",
+          "start": 66.884,
+          "end": 67.145
+        },
+        {
+          "text": "रात",
+          "romanized": "rata",
+          "start": 67.145,
+          "end": 67.536
+        },
+        {
+          "text": "वाली",
+          "romanized": "vali",
+          "start": 67.536,
+          "end": 68.057
+        },
+        {
+          "text": "यारियाँ",
+          "romanized": "yariya~",
+          "start": 68.057,
+          "end": 68.97
+        }
+      ]
+    },
+    {
+      "start": 68.97,
+      "end": 74.92,
+      "words": [
+        {
+          "text": "जान",
+          "romanized": "jana",
+          "start": 68.97,
+          "end": 70.343
+        },
+        {
+          "text": "ले",
+          "romanized": "le",
+          "start": 70.343,
+          "end": 71.258
+        },
+        {
+          "text": "सारा",
+          "romanized": "sara",
+          "start": 71.258,
+          "end": 73.089
+        },
+        {
+          "text": "जहाँ",
+          "romanized": "jaha~",
+          "start": 73.089,
+          "end": 74.92
+        }
+      ]
+    },
+    {
+      "start": 74.92,
+      "end": 78.32,
+      "words": [
+        {
+          "text": "પેથલ",
+          "romanized": "pethala",
+          "start": 74.92,
+          "end": 75.568
+        },
+        {
+          "text": "પૂરમા",
+          "romanized": "purama",
+          "start": 75.568,
+          "end": 76.377
+        },
+        {
+          "text": "સુન",
+          "romanized": "suna",
+          "start": 76.377,
+          "end": 76.863
+        },
+        {
+          "text": "લે",
+          "romanized": "le",
+          "start": 76.863,
+          "end": 77.187
+        },
+        {
+          "text": "ઓ",
+          "romanized": "o",
+          "start": 77.187,
+          "end": 77.349
+        },
+        {
+          "text": "છોરિયા",
+          "romanized": "choriya",
+          "start": 77.349,
+          "end": 78.32
+        }
+      ]
+    },
+    {
+      "start": 78.32,
+      "end": 82.27,
+      "words": [
+        {
+          "text": "झूमे",
+          "romanized": "jhume",
+          "start": 78.32,
+          "end": 79.072
+        },
+        {
+          "text": "नगरिया",
+          "romanized": "nagariya",
+          "start": 79.072,
+          "end": 80.201
+        },
+        {
+          "text": "जब-जब",
+          "romanized": "jaba-jaba",
+          "start": 80.201,
+          "end": 81.141
+        },
+        {
+          "text": "ये",
+          "romanized": "ye",
+          "start": 81.141,
+          "end": 81.518
+        },
+        {
+          "text": "घूमे",
+          "romanized": "ghume",
+          "start": 81.518,
+          "end": 82.27
+        }
+      ]
+    },
+    {
+      "start": 82.27,
+      "end": 86.16,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 82.27,
+          "end": 83.498
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 83.498,
+          "end": 84.113
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 84.113,
+          "end": 84.932
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 84.932,
+          "end": 86.16
+        }
+      ]
+    },
+    {
+      "start": 86.16,
+      "end": 90.04,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 86.16,
+          "end": 87.385
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 87.385,
+          "end": 87.998
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 87.998,
+          "end": 88.815
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 88.815,
+          "end": 90.04
+        }
+      ]
+    },
+    {
+      "start": 90.04,
+      "end": 93.76,
+      "words": [
+        {
+          "text": "પેથલ",
+          "romanized": "pethala",
+          "start": 90.04,
+          "end": 90.716
+        },
+        {
+          "text": "પૂરમા",
+          "romanized": "purama",
+          "start": 90.716,
+          "end": 91.562
+        },
+        {
+          "text": "સુન",
+          "romanized": "suna",
+          "start": 91.562,
+          "end": 92.069
+        },
+        {
+          "text": "લે",
+          "romanized": "le",
+          "start": 92.069,
+          "end": 92.407
+        },
+        {
+          "text": "ઓ",
+          "romanized": "o",
+          "start": 92.407,
+          "end": 92.576
+        },
+        {
+          "text": "છોરિયાં",
+          "romanized": "choriyam",
+          "start": 92.576,
+          "end": 93.76
+        }
+      ]
+    },
+    {
+      "start": 93.76,
+      "end": 97.61,
+      "words": [
+        {
+          "text": "झूमे",
+          "romanized": "jhume",
+          "start": 93.76,
+          "end": 94.493
+        },
+        {
+          "text": "नगरिया",
+          "romanized": "nagariya",
+          "start": 94.493,
+          "end": 95.593
+        },
+        {
+          "text": "जब-जब",
+          "romanized": "jaba-jaba",
+          "start": 95.593,
+          "end": 96.51
+        },
+        {
+          "text": "ये",
+          "romanized": "ye",
+          "start": 96.51,
+          "end": 96.877
+        },
+        {
+          "text": "घूमे",
+          "romanized": "ghume",
+          "start": 96.877,
+          "end": 97.61
+        }
+      ]
+    },
+    {
+      "start": 97.61,
+      "end": 101.46,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 97.61,
+          "end": 98.826
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 98.826,
+          "end": 99.434
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 99.434,
+          "end": 100.244
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 100.244,
+          "end": 101.46
+        }
+      ]
+    },
+    {
+      "start": 101.46,
+      "end": 106.78,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 101.46,
+          "end": 103.14
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 103.14,
+          "end": 103.98
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 103.98,
+          "end": 105.1
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 105.1,
+          "end": 106.78
+        }
+      ]
+    },
+    {
+      "start": 106.78,
+      "end": 110.16,
+      "words": [
+        {
+          "text": "આહા,",
+          "romanized": "aha,",
+          "start": 106.78,
+          "end": 107.82
+        },
+        {
+          "text": "શું",
+          "romanized": "sum",
+          "start": 107.82,
+          "end": 108.6
+        },
+        {
+          "text": "વાત",
+          "romanized": "vata",
+          "start": 108.6,
+          "end": 109.38
+        },
+        {
+          "text": "છે!",
+          "romanized": "che!",
+          "start": 109.38,
+          "end": 110.16
+        }
+      ]
+    },
+    {
+      "start": 110.16,
+      "end": 112.75,
+      "words": [
+        {
+          "text": "કડક,",
+          "romanized": "kadaka,",
+          "start": 110.16,
+          "end": 110.736
+        },
+        {
+          "text": "એ",
+          "romanized": "e",
+          "start": 110.736,
+          "end": 110.879
+        },
+        {
+          "text": "ચલ",
+          "romanized": "cala",
+          "start": 110.879,
+          "end": 111.167
+        },
+        {
+          "text": "અવે",
+          "romanized": "ave",
+          "start": 111.167,
+          "end": 111.599
+        },
+        {
+          "text": "rap",
+          "romanized": "rap",
+          "start": 111.599,
+          "end": 112.031
+        },
+        {
+          "text": "પકડ",
+          "romanized": "pakada",
+          "start": 112.031,
+          "end": 112.462
+        },
+        {
+          "text": "ને",
+          "romanized": "ne",
+          "start": 112.462,
+          "end": 112.75
+        }
+      ]
+    },
+    {
+      "start": 112.75,
+      "end": 116.73,
+      "words": [
+        {
+          "text": "Surat",
+          "romanized": "Surat",
+          "start": 112.75,
+          "end": 113.615
+        },
+        {
+          "text": "से",
+          "romanized": "se",
+          "start": 113.615,
+          "end": 113.961
+        },
+        {
+          "text": "सीधा",
+          "romanized": "sidha",
+          "start": 113.961,
+          "end": 114.653
+        },
+        {
+          "text": "Ahmedabad",
+          "romanized": "Ahmedabad",
+          "start": 114.653,
+          "end": 116.211
+        },
+        {
+          "text": "आया",
+          "romanized": "aya",
+          "start": 116.211,
+          "end": 116.73
+        }
+      ]
+    },
+    {
+      "start": 116.73,
+      "end": 120.44,
+      "words": [
+        {
+          "text": "खेलने",
+          "romanized": "khelane",
+          "start": 116.73,
+          "end": 117.443
+        },
+        {
+          "text": "के",
+          "romanized": "ke",
+          "start": 117.443,
+          "end": 117.729
+        },
+        {
+          "text": "लिए",
+          "romanized": "lie",
+          "start": 117.729,
+          "end": 118.157
+        },
+        {
+          "text": "संग",
+          "romanized": "samga",
+          "start": 118.157,
+          "end": 118.585
+        },
+        {
+          "text": "डांडिया",
+          "romanized": "damdiya",
+          "start": 118.585,
+          "end": 119.584
+        },
+        {
+          "text": "भी",
+          "romanized": "bhi",
+          "start": 119.584,
+          "end": 119.869
+        },
+        {
+          "text": "लाया",
+          "romanized": "laya",
+          "start": 119.869,
+          "end": 120.44
+        }
+      ]
+    },
+    {
+      "start": 120.44,
+      "end": 122.5,
+      "words": [
+        {
+          "text": "Tell",
+          "romanized": "Tell",
+          "start": 120.44,
+          "end": 121.029
+        },
+        {
+          "text": "me",
+          "romanized": "me",
+          "start": 121.029,
+          "end": 121.323
+        },
+        {
+          "text": "baby",
+          "romanized": "baby",
+          "start": 121.323,
+          "end": 121.911
+        },
+        {
+          "text": "girl",
+          "romanized": "girl",
+          "start": 121.911,
+          "end": 122.5
+        }
+      ]
+    },
+    {
+      "start": 122.5,
+      "end": 124.38,
+      "words": [
+        {
+          "text": "What",
+          "romanized": "What",
+          "start": 122.5,
+          "end": 122.942
+        },
+        {
+          "text": "is",
+          "romanized": "is",
+          "start": 122.942,
+          "end": 123.164
+        },
+        {
+          "text": "your",
+          "romanized": "your",
+          "start": 123.164,
+          "end": 123.606
+        },
+        {
+          "text": "name",
+          "romanized": "name",
+          "start": 123.606,
+          "end": 124.048
+        },
+        {
+          "text": "छे?",
+          "romanized": "che?",
+          "start": 124.048,
+          "end": 124.38
+        }
+      ]
+    },
+    {
+      "start": 124.38,
+      "end": 128.44,
+      "words": [
+        {
+          "text": "पहली",
+          "romanized": "pahali",
+          "start": 124.38,
+          "end": 124.921
+        },
+        {
+          "text": "नज़र",
+          "romanized": "nazara",
+          "start": 124.921,
+          "end": 125.463
+        },
+        {
+          "text": "में",
+          "romanized": "mem",
+          "start": 125.463,
+          "end": 125.869
+        },
+        {
+          "text": "हो",
+          "romanized": "ho",
+          "start": 125.869,
+          "end": 126.139
+        },
+        {
+          "text": "गया",
+          "romanized": "gaya",
+          "start": 126.139,
+          "end": 126.545
+        },
+        {
+          "text": "है",
+          "romanized": "hai",
+          "start": 126.545,
+          "end": 126.816
+        },
+        {
+          "text": "तुमसे",
+          "romanized": "tumase",
+          "start": 126.816,
+          "end": 127.493
+        },
+        {
+          "text": "प्रेम",
+          "romanized": "prema",
+          "start": 127.493,
+          "end": 128.169
+        },
+        {
+          "text": "छे",
+          "romanized": "che",
+          "start": 128.169,
+          "end": 128.44
+        }
+      ]
+    },
+    {
+      "start": 128.44,
+      "end": 132.09,
+      "words": [
+        {
+          "text": "आज",
+          "romanized": "aja",
+          "start": 128.44,
+          "end": 128.732
+        },
+        {
+          "text": "रात",
+          "romanized": "rata",
+          "start": 128.732,
+          "end": 129.17
+        },
+        {
+          "text": "एक",
+          "romanized": "eka",
+          "start": 129.17,
+          "end": 129.462
+        },
+        {
+          "text": "बार",
+          "romanized": "bara",
+          "start": 129.462,
+          "end": 129.9
+        },
+        {
+          "text": "हाथों",
+          "romanized": "hathom",
+          "start": 129.9,
+          "end": 130.63
+        },
+        {
+          "text": "में",
+          "romanized": "mem",
+          "start": 130.63,
+          "end": 131.068
+        },
+        {
+          "text": "ले",
+          "romanized": "le",
+          "start": 131.068,
+          "end": 131.36
+        },
+        {
+          "text": "के",
+          "romanized": "ke",
+          "start": 131.36,
+          "end": 131.652
+        },
+        {
+          "text": "हाथ",
+          "romanized": "hatha",
+          "start": 131.652,
+          "end": 132.09
+        }
+      ]
+    },
+    {
+      "start": 132.09,
+      "end": 136.03,
+      "words": [
+        {
+          "text": "थाम",
+          "romanized": "thama",
+          "start": 132.09,
+          "end": 132.448
+        },
+        {
+          "text": "लूँ",
+          "romanized": "lu~",
+          "start": 132.448,
+          "end": 132.806
+        },
+        {
+          "text": "कमरिया",
+          "romanized": "kamariya",
+          "start": 132.806,
+          "end": 133.523
+        },
+        {
+          "text": "तेरी,",
+          "romanized": "teri,",
+          "start": 133.523,
+          "end": 134.12
+        },
+        {
+          "text": "dance",
+          "romanized": "dance",
+          "start": 134.12,
+          "end": 134.717
+        },
+        {
+          "text": "करूँ",
+          "romanized": "karu~",
+          "start": 134.717,
+          "end": 135.194
+        },
+        {
+          "text": "तेरे",
+          "romanized": "tere",
+          "start": 135.194,
+          "end": 135.672
+        },
+        {
+          "text": "साथ",
+          "romanized": "satha",
+          "start": 135.672,
+          "end": 136.03
+        }
+      ]
+    },
+    {
+      "start": 136.03,
+      "end": 139.28,
+      "words": [
+        {
+          "text": "जिसको",
+          "romanized": "jisako",
+          "start": 136.03,
+          "end": 136.68
+        },
+        {
+          "text": "है",
+          "romanized": "hai",
+          "start": 136.68,
+          "end": 136.94
+        },
+        {
+          "text": "नाचना",
+          "romanized": "nacana",
+          "start": 136.94,
+          "end": 137.59
+        },
+        {
+          "text": "वो",
+          "romanized": "vo",
+          "start": 137.59,
+          "end": 137.85
+        },
+        {
+          "text": "floor",
+          "romanized": "floor",
+          "start": 137.85,
+          "end": 138.5
+        },
+        {
+          "text": "पे",
+          "romanized": "pe",
+          "start": 138.5,
+          "end": 138.76
+        },
+        {
+          "text": "आ",
+          "romanized": "a",
+          "start": 138.76,
+          "end": 138.89
+        },
+        {
+          "text": "जाए",
+          "romanized": "jae",
+          "start": 138.89,
+          "end": 139.28
+        }
+      ]
+    },
+    {
+      "start": 139.28,
+      "end": 142.81,
+      "words": [
+        {
+          "text": "जिसका",
+          "romanized": "jisaka",
+          "start": 139.28,
+          "end": 139.889
+        },
+        {
+          "text": "जो",
+          "romanized": "jo",
+          "start": 139.889,
+          "end": 140.132
+        },
+        {
+          "text": "पसंदीदा",
+          "romanized": "pasamdida",
+          "start": 140.132,
+          "end": 140.984
+        },
+        {
+          "text": "step",
+          "romanized": "step",
+          "start": 140.984,
+          "end": 141.471
+        },
+        {
+          "text": "करके",
+          "romanized": "karake",
+          "start": 141.471,
+          "end": 141.958
+        },
+        {
+          "text": "वो",
+          "romanized": "vo",
+          "start": 141.958,
+          "end": 142.201
+        },
+        {
+          "text": "दिखाए",
+          "romanized": "dikhae",
+          "start": 142.201,
+          "end": 142.81
+        }
+      ]
+    },
+    {
+      "start": 142.81,
+      "end": 159.16,
+      "words": [
+        {
+          "text": "ઓ,",
+          "romanized": "o,",
+          "start": 142.81,
+          "end": 148.26
+        },
+        {
+          "text": "હાલો",
+          "romanized": "halo",
+          "start": 148.26,
+          "end": 159.16
+        }
+      ]
+    },
+    {
+      "start": 159.16,
+      "end": 163.05,
+      "words": [
+        {
+          "text": "Funky",
+          "romanized": "Funky",
+          "start": 159.16,
+          "end": 159.749
+        },
+        {
+          "text": "feeling",
+          "romanized": "feeling",
+          "start": 159.749,
+          "end": 160.575
+        },
+        {
+          "text": "है,",
+          "romanized": "hai,",
+          "start": 160.575,
+          "end": 160.928
+        },
+        {
+          "text": "क्यूँ",
+          "romanized": "kyu~",
+          "start": 160.928,
+          "end": 161.518
+        },
+        {
+          "text": "होना",
+          "romanized": "hona",
+          "start": 161.518,
+          "end": 161.989
+        },
+        {
+          "text": "जज़्बाती?",
+          "romanized": "jazbati?",
+          "start": 161.989,
+          "end": 163.05
+        }
+      ]
+    },
+    {
+      "start": 163.05,
+      "end": 166.96,
+      "words": [
+        {
+          "text": "(ज-ज-ज-ज",
+          "romanized": "(ja-ja-ja-ja",
+          "start": 163.05,
+          "end": 163.919
+        },
+        {
+          "text": "जज़्बाती,",
+          "romanized": "jazbati,",
+          "start": 163.919,
+          "end": 164.896
+        },
+        {
+          "text": "क्यूँ",
+          "romanized": "kyu~",
+          "start": 164.896,
+          "end": 165.439
+        },
+        {
+          "text": "होना",
+          "romanized": "hona",
+          "start": 165.439,
+          "end": 165.874
+        },
+        {
+          "text": "जज़्बाती?)",
+          "romanized": "jazbati?)",
+          "start": 165.874,
+          "end": 166.96
+        }
+      ]
+    },
+    {
+      "start": 166.96,
+      "end": 170.32,
+      "words": [
+        {
+          "text": "छोरे",
+          "romanized": "chore",
+          "start": 166.96,
+          "end": 167.423
+        },
+        {
+          "text": "swag",
+          "romanized": "swag",
+          "start": 167.423,
+          "end": 167.887
+        },
+        {
+          "text": "वाले,",
+          "romanized": "vale,",
+          "start": 167.887,
+          "end": 168.466
+        },
+        {
+          "text": "छोरियाँ",
+          "romanized": "choriya~",
+          "start": 168.466,
+          "end": 169.277
+        },
+        {
+          "text": "हैं",
+          "romanized": "haim",
+          "start": 169.277,
+          "end": 169.625
+        },
+        {
+          "text": "नखराती",
+          "romanized": "nakharati",
+          "start": 169.625,
+          "end": 170.32
+        }
+      ]
+    },
+    {
+      "start": 170.32,
+      "end": 174.65,
+      "words": [
+        {
+          "text": "हाए,",
+          "romanized": "hae,",
+          "start": 170.32,
+          "end": 171.145
+        },
+        {
+          "text": "नखराती,",
+          "romanized": "nakharati,",
+          "start": 171.145,
+          "end": 172.588
+        },
+        {
+          "text": "नखरे",
+          "romanized": "nakhare",
+          "start": 172.588,
+          "end": 173.413
+        },
+        {
+          "text": "दिखाती",
+          "romanized": "dikhati",
+          "start": 173.413,
+          "end": 174.65
+        }
+      ]
+    },
+    {
+      "start": 174.65,
+      "end": 178.33,
+      "words": [
+        {
+          "text": "Funky",
+          "romanized": "Funky",
+          "start": 174.65,
+          "end": 175.225
+        },
+        {
+          "text": "feeling",
+          "romanized": "feeling",
+          "start": 175.225,
+          "end": 176.03
+        },
+        {
+          "text": "है",
+          "romanized": "hai",
+          "start": 176.03,
+          "end": 176.26
+        },
+        {
+          "text": "क्यूँ",
+          "romanized": "kyu~",
+          "start": 176.26,
+          "end": 176.835
+        },
+        {
+          "text": "होना",
+          "romanized": "hona",
+          "start": 176.835,
+          "end": 177.295
+        },
+        {
+          "text": "जज़्बाती?",
+          "romanized": "jazbati?",
+          "start": 177.295,
+          "end": 178.33
+        }
+      ]
+    },
+    {
+      "start": 178.33,
+      "end": 182.22,
+      "words": [
+        {
+          "text": "(ज-ज-ज-ज",
+          "romanized": "(ja-ja-ja-ja",
+          "start": 178.33,
+          "end": 179.194
+        },
+        {
+          "text": "जज़्बाती,",
+          "romanized": "jazbati,",
+          "start": 179.194,
+          "end": 180.167
+        },
+        {
+          "text": "क्यूँ",
+          "romanized": "kyu~",
+          "start": 180.167,
+          "end": 180.707
+        },
+        {
+          "text": "होना",
+          "romanized": "hona",
+          "start": 180.707,
+          "end": 181.139
+        },
+        {
+          "text": "जज़्बाती?)",
+          "romanized": "jazbati?)",
+          "start": 181.139,
+          "end": 182.22
+        }
+      ]
+    },
+    {
+      "start": 182.22,
+      "end": 186.04,
+      "words": [
+        {
+          "text": "छोरे",
+          "romanized": "chore",
+          "start": 182.22,
+          "end": 182.747
+        },
+        {
+          "text": "swag",
+          "romanized": "swag",
+          "start": 182.747,
+          "end": 183.274
+        },
+        {
+          "text": "वाले,",
+          "romanized": "vale,",
+          "start": 183.274,
+          "end": 183.932
+        },
+        {
+          "text": "छोरियाँ",
+          "romanized": "choriya~",
+          "start": 183.932,
+          "end": 184.854
+        },
+        {
+          "text": "हैं",
+          "romanized": "haim",
+          "start": 184.854,
+          "end": 185.25
+        },
+        {
+          "text": "नखराती",
+          "romanized": "nakharati",
+          "start": 185.25,
+          "end": 186.04
+        }
+      ]
+    },
+    {
+      "start": 186.04,
+      "end": 187.0,
+      "words": [
+        {
+          "text": "हाए,",
+          "romanized": "hae,",
+          "start": 186.04,
+          "end": 186.223
+        },
+        {
+          "text": "नखराती,",
+          "romanized": "nakharati,",
+          "start": 186.223,
+          "end": 186.543
+        },
+        {
+          "text": "नखरे",
+          "romanized": "nakhare",
+          "start": 186.543,
+          "end": 186.726
+        },
+        {
+          "text": "दिखाती",
+          "romanized": "dikhati",
+          "start": 186.726,
+          "end": 187.0
+        }
+      ]
+    },
+    {
+      "start": 189.3,
+      "end": 189.4,
+      "words": [
+        {
+          "text": "हाँ,",
+          "romanized": "ha~,",
+          "start": 189.3,
+          "end": 189.315
+        },
+        {
+          "text": "एक",
+          "romanized": "eka",
+          "start": 189.315,
+          "end": 189.322
+        },
+        {
+          "text": "बस",
+          "romanized": "basa",
+          "start": 189.322,
+          "end": 189.33
+        },
+        {
+          "text": "यही",
+          "romanized": "yahi",
+          "start": 189.33,
+          "end": 189.341
+        },
+        {
+          "text": "बात",
+          "romanized": "bata",
+          "start": 189.341,
+          "end": 189.352
+        },
+        {
+          "text": "बोलें",
+          "romanized": "bolem",
+          "start": 189.352,
+          "end": 189.37
+        },
+        {
+          "text": "repeat",
+          "romanized": "repeat",
+          "start": 189.37,
+          "end": 189.393
+        },
+        {
+          "text": "पे",
+          "romanized": "pe",
+          "start": 189.393,
+          "end": 189.4
+        }
+      ]
+    },
+    {
+      "start": 193.4,
+      "end": 193.5,
+      "words": [
+        {
+          "text": "\"हम",
+          "romanized": "\"hama",
+          "start": 193.4,
+          "end": 193.42
+        },
+        {
+          "text": "जैसा",
+          "romanized": "jaisa",
+          "start": 193.42,
+          "end": 193.447
+        },
+        {
+          "text": "कोई",
+          "romanized": "koi",
+          "start": 193.447,
+          "end": 193.467
+        },
+        {
+          "text": "कहाँ\"",
+          "romanized": "kaha~\"",
+          "start": 193.467,
+          "end": 193.5
+        }
+      ]
+    },
+    {
+      "start": 199.21,
+      "end": 199.31,
+      "words": [
+        {
+          "text": "પેથલ",
+          "romanized": "pethala",
+          "start": 199.21,
+          "end": 199.229
+        },
+        {
+          "text": "પૂરમા",
+          "romanized": "purama",
+          "start": 199.229,
+          "end": 199.253
+        },
+        {
+          "text": "સુનલે",
+          "romanized": "sunale",
+          "start": 199.253,
+          "end": 199.277
+        },
+        {
+          "text": "ઓ",
+          "romanized": "o",
+          "start": 199.277,
+          "end": 199.281
+        },
+        {
+          "text": "છોરિયા",
+          "romanized": "choriya",
+          "start": 199.281,
+          "end": 199.31
+        }
+      ]
+    },
+    {
+      "start": 203.22,
+      "end": 203.32,
+      "words": [
+        {
+          "text": "झूमे",
+          "romanized": "jhume",
+          "start": 203.22,
+          "end": 203.239
+        },
+        {
+          "text": "नगरिया",
+          "romanized": "nagariya",
+          "start": 203.239,
+          "end": 203.268
+        },
+        {
+          "text": "जब-जब",
+          "romanized": "jaba-jaba",
+          "start": 203.268,
+          "end": 203.291
+        },
+        {
+          "text": "ये",
+          "romanized": "ye",
+          "start": 203.291,
+          "end": 203.301
+        },
+        {
+          "text": "घूमे",
+          "romanized": "ghume",
+          "start": 203.301,
+          "end": 203.32
+        }
+      ]
+    },
+    {
+      "start": 207.03,
+      "end": 207.13,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 207.03,
+          "end": 207.062
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 207.062,
+          "end": 207.077
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 207.077,
+          "end": 207.098
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 207.098,
+          "end": 207.13
+        }
+      ]
+    },
+    {
+      "start": 210.89,
+      "end": 210.99,
+      "words": [
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 210.89,
+          "end": 210.922
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 210.922,
+          "end": 210.937
+        },
+        {
+          "text": "થારી",
+          "romanized": "thari",
+          "start": 210.937,
+          "end": 210.958
+        },
+        {
+          "text": "કમરિયા",
+          "romanized": "kamariya",
+          "start": 210.958,
+          "end": 210.99
+        }
+      ]
+    },
+    {
+      "start": 214.88,
+      "end": 214.98,
+      "words": [
+        {
+          "text": "પેથલ",
+          "romanized": "pethala",
+          "start": 214.88,
+          "end": 214.896
+        },
+        {
+          "text": "પૂરમા",
+          "romanized": "purama",
+          "start": 214.896,
+          "end": 214.916
+        },
+        {
+          "text": "પાવો",
+          "romanized": "pavo",
+          "start": 214.916,
+          "end": 214.932
+        },
+        {
+          "text": "વાગ્યો",
+          "romanized": "vagyo",
+          "start": 214.932,
+          "end": 214.956
+        },
+        {
+          "text": "ને",
+          "romanized": "ne",
+          "start": 214.956,
+          "end": 214.964
+        },
+        {
+          "text": "મારો",
+          "romanized": "maro",
+          "start": 214.964,
+          "end": 214.98
+        }
+      ]
+    },
+    {
+      "start": 218.47,
+      "end": 218.57,
+      "words": [
+        {
+          "text": "સૂતો",
+          "romanized": "suto",
+          "start": 218.47,
+          "end": 218.487
+        },
+        {
+          "text": "સૂનીડો",
+          "romanized": "sunido",
+          "start": 218.487,
+          "end": 218.512
+        },
+        {
+          "text": "જાગ્યો",
+          "romanized": "jagyo",
+          "start": 218.512,
+          "end": 218.537
+        },
+        {
+          "text": "જવાન",
+          "romanized": "javana",
+          "start": 218.537,
+          "end": 218.553
+        },
+        {
+          "text": "લાગલ",
+          "romanized": "lagala",
+          "start": 218.553,
+          "end": 218.57
+        }
+      ]
+    },
+    {
+      "start": 222.35,
+      "end": 222.45,
+      "words": [
+        {
+          "text": "ભંમરિયા",
+          "romanized": "bhammariya",
+          "start": 222.35,
+          "end": 222.385
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 222.385,
+          "end": 222.4
+        },
+        {
+          "text": "લાલ",
+          "romanized": "lala",
+          "start": 222.4,
+          "end": 222.415
+        },
+        {
+          "text": "ભંમરિયા",
+          "romanized": "bhammariya",
+          "start": 222.415,
+          "end": 222.45
+        }
+      ]
+    },
+    {
+      "start": 226.0,
+      "end": 226.1,
+      "words": [
+        {
+          "text": "ભંમરિયા",
+          "romanized": "bhammariya",
+          "start": 226.0,
+          "end": 226.035
+        },
+        {
+          "text": "રે,",
+          "romanized": "re,",
+          "start": 226.035,
+          "end": 226.05
+        },
+        {
+          "text": "લાલ",
+          "romanized": "lala",
+          "start": 226.05,
+          "end": 226.065
+        },
+        {
+          "text": "ભંમરિયા",
+          "romanized": "bhammariya",
+          "start": 226.065,
+          "end": 226.1
+        }
+      ]
+    }
+  ]
+}

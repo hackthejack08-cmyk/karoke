@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karakoke</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Knewave&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <button id="brand" class="brand" type="button">Karakoke</button>
+            <nav aria-label="Primary navigation">
+                <button class="nav-link active" type="button">Library</button>
+            </nav>
+            <button id="add-song-button" class="primary compact" type="button">Add song</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="library-view">
+            <div class="page-heading">
+                <div>
+                    <h1>Your songs</h1>
+                    <p>Choose a ready track or add something new.</p>
+                </div>
+                <button id="refresh-library" class="secondary" type="button">Refresh</button>
+            </div>
+            <div class="list-labels" aria-hidden="true">
+                <span>Song</span>
+                <span>Status</span>
+            </div>
+            <div id="song-library" class="song-grid" aria-live="polite"></div>
+        </section>
+
+        <section id="player-view" class="player-view" hidden>
+            <video id="background-video" muted playsinline></video>
+            <div class="video-shade"></div>
+
+            <div class="player-shell">
+                <div class="player-topbar">
+                    <button id="back-button" class="player-back" type="button">← Library</button>
+                    <div class="track-heading">
+                        <h1 id="player-title"></h1>
+                        <p><span id="player-artist"></span> <span aria-hidden="true">·</span> <span id="lyrics-source"></span></p>
+                    </div>
+                </div>
+
+                <div id="lyrics" aria-live="off">Loading lyrics…</div>
+
+                <div class="player-controls">
+                    <audio id="player" controls></audio>
+                    <button id="script-toggle" class="secondary" type="button">Show Romanized</button>
+                    <button id="edit-lyrics-button" class="secondary" type="button">Edit lyrics</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="upload-modal" class="modal" hidden>
+        <button id="upload-backdrop" class="modal-backdrop" type="button" aria-label="Close add-song dialog"></button>
+        <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="upload-title">
+            <div class="modal-heading">
+                <div>
+                    <h2 id="upload-title">Add a song</h2>
+                    <p>Audio and MP4 files are processed locally.</p>
+                </div>
+                <button id="close-upload" class="icon-button" type="button" aria-label="Close">×</button>
+            </div>
+
+            <form id="upload-form">
+                <div class="form-grid">
+                    <label>
+                        Song title
+                        <input name="title" required placeholder="Baka Mitai">
+                    </label>
+                    <label>
+                        Artist
+                        <input name="artist" required placeholder="Kazuma Kiryu">
+                    </label>
+                    <label>
+                        Album <span>(optional)</span>
+                        <input name="album" placeholder="Yakuza 0 OST">
+                    </label>
+                    <label>
+                        LRCLIB ID <span>(optional)</span>
+                        <input name="lrclib_track_id" inputmode="numeric" placeholder="Improves lyric matching">
+                    </label>
+                </div>
+
+                <label class="file-picker">
+                    <input id="song-file" name="file" type="file" accept="audio/*,video/mp4" required>
+                    <span id="file-label">Choose an audio file or MP4</span>
+                </label>
+
+                <button id="upload-button" class="primary" type="submit">Add to library</button>
+                <p id="upload-message" role="status"></p>
+            </form>
+        </section>
+    </div>
+
+    <div id="lyrics-editor-modal" class="modal" hidden>
+        <button id="lyrics-editor-backdrop" class="modal-backdrop" type="button" aria-label="Close lyric editor"></button>
+        <section class="modal-card lyrics-editor-card" role="dialog" aria-modal="true" aria-labelledby="lyrics-editor-title">
+            <div class="modal-heading">
+                <div>
+                    <h2 id="lyrics-editor-title">Correct lyrics</h2>
+                    <p>Keep one non-empty line for every timed line. Timing will be preserved.</p>
+                </div>
+                <button id="close-lyrics-editor" class="icon-button" type="button" aria-label="Close">×</button>
+            </div>
+            <textarea id="lyrics-editor" spellcheck="false"></textarea>
+            <p id="lyrics-editor-message" role="status"></p>
+            <button id="save-lyrics" class="primary" type="button">Save corrected lyrics</button>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

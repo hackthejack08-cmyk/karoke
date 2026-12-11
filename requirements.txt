@@ -1,0 +1,5 @@
+demucs
+SoundFile
+faster-whisper
+Unidecode
+indic-transliteration

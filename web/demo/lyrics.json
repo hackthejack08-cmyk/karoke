@@ -1,0 +1,571 @@
+{
+  "language": "hi",
+  "language_probability": 0.76,
+  "text": "बंबर्या बंबर्या चमचम नाच्राजे तमदम दोलभाजे नूंस्टपहला मचेगा औई नाच्चो सरे अपनी पेमजे रादबाली आर्या जाले सारा जाहा पेखल पुर्मा अस्र लेो चोर्या चूमे नागर्या जब-जब ये गूमे भुर्मा Continuing औरे उ काह साब राइप पगार ने शृरिद से सीद Alumni उनके सावे राइपागा ने ये संग टानी अपी लाया तल ही बेवी भडो वटे शोड ले मच्फे टेर ली �Nस्धर मे � hogüs आublik तुम से ब्रे मच्फे नााा पुअग सब भागी फिलिग हा क्यु हूना जस्वागथी आरतार कम्मरिया आरतार कम्मरिया एखटर पुर्मा पावो वागों मरो सुतो सुनीडो जागो जबान लालबम्मरिया लालबम्मरिया",
+  "words": [
+    {
+      "word": "बंबर्या",
+      "start": 3.44,
+      "end": 4.36,
+      "probability": 0.567
+    },
+    {
+      "word": "बंबर्या",
+      "start": 7.05,
+      "end": 8.41,
+      "probability": 0.876
+    },
+    {
+      "word": "चमचम",
+      "start": 41.88,
+      "end": 42.58,
+      "probability": 0.528
+    },
+    {
+      "word": "नाच्राजे",
+      "start": 42.58,
+      "end": 43.54,
+      "probability": 0.799
+    },
+    {
+      "word": "तमदम",
+      "start": 43.54,
+      "end": 44.46,
+      "probability": 0.618
+    },
+    {
+      "word": "दोलभाजे",
+      "start": 44.46,
+      "end": 45.52,
+      "probability": 0.746
+    },
+    {
+      "word": "नूंस्टपहला",
+      "start": 45.52,
+      "end": 46.9,
+      "probability": 0.606
+    },
+    {
+      "word": "मचेगा",
+      "start": 46.9,
+      "end": 47.7,
+      "probability": 0.833
+    },
+    {
+      "word": "औई",
+      "start": 47.7,
+      "end": 48.36,
+      "probability": 0.494
+    },
+    {
+      "word": "नाच्चो",
+      "start": 48.36,
+      "end": 48.78,
+      "probability": 0.683
+    },
+    {
+      "word": "सरे",
+      "start": 48.78,
+      "end": 49.44,
+      "probability": 0.524
+    },
+    {
+      "word": "अपनी",
+      "start": 49.44,
+      "end": 50.24,
+      "probability": 0.893
+    },
+    {
+      "word": "पेमजे",
+      "start": 50.24,
+      "end": 51.04,
+      "probability": 0.58
+    },
+    {
+      "word": "रादबाली",
+      "start": 51.04,
+      "end": 52.26,
+      "probability": 0.588
+    },
+    {
+      "word": "आर्या",
+      "start": 52.26,
+      "end": 52.98,
+      "probability": 0.741
+    },
+    {
+      "word": "जाले",
+      "start": 52.98,
+      "end": 54.1,
+      "probability": 0.725
+    },
+    {
+      "word": "सारा",
+      "start": 54.1,
+      "end": 54.7,
+      "probability": 0.886
+    },
+    {
+      "word": "जाहा",
+      "start": 54.7,
+      "end": 56.64,
+      "probability": 0.768
+    },
+    {
+      "word": "पेखल",
+      "start": 58.9,
+      "end": 59.72,
+      "probability": 0.472
+    },
+    {
+      "word": "पुर्मा",
+      "start": 59.72,
+      "end": 60.66,
+      "probability": 0.795
+    },
+    {
+      "word": "अस्र",
+      "start": 60.66,
+      "end": 61.12,
+      "probability": 0.582
+    },
+    {
+      "word": "लेो",
+      "start": 61.12,
+      "end": 61.72,
+      "probability": 0.695
+    },
+    {
+      "word": "चोर्या",
+      "start": 61.72,
+      "end": 62.68,
+      "probability": 0.794
+    },
+    {
+      "word": "चूमे",
+      "start": 62.68,
+      "end": 63.46,
+      "probability": 0.727
+    },
+    {
+      "word": "नागर्या",
+      "start": 63.46,
+      "end": 64.56,
+      "probability": 0.892
+    },
+    {
+      "word": "जब",
+      "start": 64.56,
+      "end": 64.96,
+      "probability": 0.884
+    },
+    {
+      "word": "-जब",
+      "start": 64.96,
+      "end": 65.3,
+      "probability": 0.823
+    },
+    {
+      "word": "ये",
+      "start": 65.3,
+      "end": 65.6,
+      "probability": 0.767
+    },
+    {
+      "word": "गूमे",
+      "start": 65.6,
+      "end": 66.46,
+      "probability": 0.731
+    },
+    {
+      "word": "भुर्मा",
+      "start": 75.72,
+      "end": 76.52,
+      "probability": 0.263
+    },
+    {
+      "word": "Continuing",
+      "start": 76.52,
+      "end": 77.32,
+      "probability": 0.0
+    },
+    {
+      "word": "औरे",
+      "start": 89.52,
+      "end": 90.32,
+      "probability": 0.176
+    },
+    {
+      "word": "उ",
+      "start": 90.32,
+      "end": 90.32,
+      "probability": 0.2
+    },
+    {
+      "word": "काह",
+      "start": 90.32,
+      "end": 90.32,
+      "probability": 0.038
+    },
+    {
+      "word": "साब",
+      "start": 90.32,
+      "end": 90.46,
+      "probability": 0.176
+    },
+    {
+      "word": "राइप",
+      "start": 90.46,
+      "end": 90.72,
+      "probability": 0.245
+    },
+    {
+      "word": "पगार",
+      "start": 90.72,
+      "end": 91.12,
+      "probability": 0.275
+    },
+    {
+      "word": "ने",
+      "start": 91.12,
+      "end": 91.26,
+      "probability": 0.614
+    },
+    {
+      "word": "शृरिद",
+      "start": 91.26,
+      "end": 92.1,
+      "probability": 0.229
+    },
+    {
+      "word": "से",
+      "start": 92.1,
+      "end": 92.4,
+      "probability": 0.746
+    },
+    {
+      "word": "सीद",
+      "start": 92.4,
+      "end": 92.94,
+      "probability": 0.608
+    },
+    {
+      "word": "Alumni",
+      "start": 92.94,
+      "end": 93.2,
+      "probability": 0.0
+    },
+    {
+      "word": "उनके",
+      "start": 95.54,
+      "end": 96.34,
+      "probability": 0.224
+    },
+    {
+      "word": "सावे",
+      "start": 96.34,
+      "end": 96.44,
+      "probability": 0.283
+    },
+    {
+      "word": "राइपागा",
+      "start": 96.44,
+      "end": 96.44,
+      "probability": 0.628
+    },
+    {
+      "word": "ने",
+      "start": 96.44,
+      "end": 96.44,
+      "probability": 0.487
+    },
+    {
+      "word": "ये",
+      "start": 96.44,
+      "end": 96.72,
+      "probability": 0.433
+    },
+    {
+      "word": "संग",
+      "start": 96.72,
+      "end": 97.22,
+      "probability": 0.782
+    },
+    {
+      "word": "टानी",
+      "start": 97.22,
+      "end": 97.82,
+      "probability": 0.599
+    },
+    {
+      "word": "अपी",
+      "start": 97.82,
+      "end": 98.3,
+      "probability": 0.567
+    },
+    {
+      "word": "लाया",
+      "start": 98.3,
+      "end": 98.82,
+      "probability": 0.89
+    },
+    {
+      "word": "तल",
+      "start": 99.14,
+      "end": 99.54,
+      "probability": 0.2
+    },
+    {
+      "word": "ही",
+      "start": 99.54,
+      "end": 99.7,
+      "probability": 0.332
+    },
+    {
+      "word": "बेवी",
+      "start": 99.7,
+      "end": 100.1,
+      "probability": 0.54
+    },
+    {
+      "word": "भडो",
+      "start": 100.1,
+      "end": 100.5,
+      "probability": 0.245
+    },
+    {
+      "word": "वटे",
+      "start": 100.5,
+      "end": 101.66,
+      "probability": 0.393
+    },
+    {
+      "word": "शोड",
+      "start": 101.66,
+      "end": 102.14,
+      "probability": 0.546
+    },
+    {
+      "word": "ले",
+      "start": 102.14,
+      "end": 102.32,
+      "probability": 0.59
+    },
+    {
+      "word": "मच्फे",
+      "start": 102.32,
+      "end": 102.78,
+      "probability": 0.617
+    },
+    {
+      "word": "टेर",
+      "start": 102.78,
+      "end": 103.36,
+      "probability": 0.405
+    },
+    {
+      "word": "ली",
+      "start": 103.36,
+      "end": 103.62,
+      "probability": 0.698
+    },
+    {
+      "word": "�Nस्धर",
+      "start": 103.62,
+      "end": 104.28,
+      "probability": 0.36
+    },
+    {
+      "word": "मे",
+      "start": 104.28,
+      "end": 104.52,
+      "probability": 0.927
+    },
+    {
+      "word": "�",
+      "start": 104.52,
+      "end": 104.68,
+      "probability": 0.05
+    },
+    {
+      "word": "hogüs",
+      "start": 104.68,
+      "end": 105.08,
+      "probability": 0.0
+    },
+    {
+      "word": "आublik",
+      "start": 105.08,
+      "end": 105.38,
+      "probability": 0.138
+    },
+    {
+      "word": "तुम",
+      "start": 105.38,
+      "end": 105.72,
+      "probability": 0.763
+    },
+    {
+      "word": "से",
+      "start": 105.72,
+      "end": 105.98,
+      "probability": 0.652
+    },
+    {
+      "word": "ब्रे",
+      "start": 105.98,
+      "end": 106.28,
+      "probability": 0.588
+    },
+    {
+      "word": "मच्फे",
+      "start": 106.28,
+      "end": 106.66,
+      "probability": 0.91
+    },
+    {
+      "word": "नााा",
+      "start": 106.66,
+      "end": 107.82,
+      "probability": 0.229
+    },
+    {
+      "word": "पुअग",
+      "start": 118.76,
+      "end": 119.1,
+      "probability": 0.327
+    },
+    {
+      "word": "सब",
+      "start": 119.1,
+      "end": 119.38,
+      "probability": 0.147
+    },
+    {
+      "word": "भागी",
+      "start": 119.38,
+      "end": 119.38,
+      "probability": 0.424
+    },
+    {
+      "word": "फिलिग",
+      "start": 119.38,
+      "end": 120.0,
+      "probability": 0.414
+    },
+    {
+      "word": "हा",
+      "start": 120.0,
+      "end": 120.26,
+      "probability": 0.377
+    },
+    {
+      "word": "क्यु",
+      "start": 120.26,
+      "end": 120.64,
+      "probability": 0.568
+    },
+    {
+      "word": "हूना",
+      "start": 120.64,
+      "end": 121.24,
+      "probability": 0.598
+    },
+    {
+      "word": "जस्वागथी",
+      "start": 121.88,
+      "end": 122.28,
+      "probability": 0.63
+    },
+    {
+      "word": "आरतार",
+      "start": 152.28,
+      "end": 152.94,
+      "probability": 0.596
+    },
+    {
+      "word": "कम्मरिया",
+      "start": 152.94,
+      "end": 154.9,
+      "probability": 0.62
+    },
+    {
+      "word": "आरतार",
+      "start": 154.9,
+      "end": 156.78,
+      "probability": 0.753
+    },
+    {
+      "word": "कम्मरिया",
+      "start": 156.78,
+      "end": 158.56,
+      "probability": 0.969
+    },
+    {
+      "word": "एखटर",
+      "start": 158.56,
+      "end": 159.62,
+      "probability": 0.342
+    },
+    {
+      "word": "पुर्मा",
+      "start": 159.62,
+      "end": 160.58,
+      "probability": 0.782
+    },
+    {
+      "word": "पावो",
+      "start": 160.58,
+      "end": 161.4,
+      "probability": 0.822
+    },
+    {
+      "word": "वागों",
+      "start": 161.4,
+      "end": 162.06,
+      "probability": 0.659
+    },
+    {
+      "word": "मरो",
+      "start": 162.06,
+      "end": 162.56,
+      "probability": 0.623
+    },
+    {
+      "word": "सुतो",
+      "start": 162.56,
+      "end": 163.2,
+      "probability": 0.758
+    },
+    {
+      "word": "सुनीडो",
+      "start": 163.2,
+      "end": 164.34,
+      "probability": 0.725
+    },
+    {
+      "word": "जागो",
+      "start": 164.34,
+      "end": 165.2,
+      "probability": 0.925
+    },
+    {
+      "word": "जबान",
+      "start": 165.2,
+      "end": 165.9,
+      "probability": 0.81
+    },
+    {
+      "word": "लालबम्मरिया",
+      "start": 165.9,
+      "end": 167.76,
+      "probability": 0.747
+    },
+    {
+      "word": "लालबम्मरिया",
+      "start": 167.76,
+      "end": 170.02,
+      "probability": 0.875
+    }
+  ]
+}

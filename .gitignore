@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.db.*
+*.bak
+*.log
+.env
+.env.*
+!.env.example
+library/
+processor/input/
+processor/output/
+web/demo/*.wav
+web/demo/*.mp3
+web/demo/*.mp4
